@@ -1,0 +1,93 @@
+.wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  transition: background 0.4s;
+}
+
+.wrapper.dark {
+  background: linear-gradient(135deg, #1f2933, #111827);
+}
+
+.otp-card {
+  background: #fff;
+  padding: 32px;
+  width: 380px;
+  border-radius: 16px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  position: relative;
+}
+
+.wrapper.dark .otp-card {
+  background: #1f2933;
+  color: #f3f4f6;
+}
+
+.theme-toggle {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: none;
+  border: none;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.title {
+  margin: 0;
+  font-size: 24px;
+}
+
+.subtitle {
+  margin: 8px 0 24px;
+  font-size: 14px;
+  opacity: 0.7;
+}
+
+.otp-box {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 24px;
+}
+
+.otp-input {
+  width: 48px;
+  height: 56px;
+  font-size: 22px;
+  text-align: center;
+  border-radius: 10px;
+  border: 2px solid #d1d5db;
+  transition: border-color 0.3s, transform 0.1s;
+}
+
+.otp-input:focus {
+  border-color: #667eea;
+  transform: scale(1.05);
+  outline: none;
+}
+
+.wrapper.dark .otp-input {
+  background: #111827;
+  border-color: #374151;
+  color: #fff;
+}
+
+.otp-btn {
+  width: 100%;
+  height: 48px;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: #fff;
+  cursor: pointer;
+}
+
+.otp-btn:hover {
+  opacity: 0.9;
+}
